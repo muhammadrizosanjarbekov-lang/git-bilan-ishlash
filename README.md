@@ -1,0 +1,1 @@
+bu papkani ichida kerakli malumotlar bor
