@@ -6,6 +6,49 @@
     <title>Document</title>
 </head>
 <body>
-    <p>Salom dunyo</p>
+    <h1>1.Loyihani boshlash (git init)</h1>
+    <hr>
+    <p style="color: gray;">Yangi loyia yaratganingizda,Git-ga uni kuzatishni buyurish uchun git init buyrugidan foydalanasiz</p>
+    <hr>
+    <div class="keraklimalumot">
+        <h2 style="color: purple;">Bu buyruq loyiha papkasida .git yashirin pakasini yaratadi. Uni o'chirib yuborsangiz barcha tarix o'chib ketadi</h2>
+    </div>
+    <h1>2.Fayllarni kuzatish(git add)</h1>
+    <hr>
+    <p style="color: gray;">Fayllarni o'zgartirgach, ularni "staging area" (sahna) ga qo'shishingiz kerak, Bu "Bu fayllarni keyingi commit-ga tayyorla" degani</p>
+    <p style="color: red;">git add index.html <span style="color: gray;">-- bitta faylni qoshisih</span></p>
+    <p style="color: red;">git add . <span style="color: gray;">-- barcha o'zgargan fayllarni qo'shish</span></p>
+    <h1>3.Tarixga yozish (git commit)</h1>
+    <hr>
+    <p style="color: gray;">Sahnadagi fayllarni git commit -m "izoh" buyrug'i bilan tarixga muhrlaysiz</p>
+    <div class="keraklimalumotdivi">
+        <h2>Har doim tushunarli izoh yozing "nimadir o'zgardi " emas, "header qismini rangi o'zgardi" deb yozish xato</h2>
+
+    </div>
+    <h1>4.Orqaga qaytish (git reset --hard bu yerga o'sha qaytmoqchi bolgan idni yozamiz)</h1>
+    <h1>5.Tarizni tekshirish(git log)</h1>
+    <hr>
+    <p>loyiha davomida kim nima qilganini ko'rish uchun <span style="color: red;">git log</span> buyrug'i ishlatiladi. U barcha commitlarni id kodini va vaqtni ko'rsatadi.</p>
+    <h1>Git Shoxlari (Branches)</h1>
+    <p style="color: gray;">Shoxlar -- bu Git-ning eng kuchli funksiyalaridan biri . Ular sizga asosiy kodingizga zarar yetkazmagan holda yangi funksiyalar sinab ko'rish imknini beradi.</p>
+    <hr>
+    <h1>Nima uchun shoxlar kerak?</h1>
+    <hr>
+    <p style="color: gray;"> Tasavur qiling, sizning saytingiz ishlab turibdi (main shoxi ). Siz yangi "Chat funksiyasini qo'shmoqchisiz . Agar siz to'g'ridan to'g'ri mainda ishlasangiz va xato qilsangiz butun sayt toxtab qolishi mumkin."</p>
+    <br>
+    <br>
+    <br>
+    <p style="color: gray;">Buning o'rniga siz <span style="color: red;">chat-feature</span> nomli yangi shox ochasiz. Unda hamma narsani tayyorlab tekshirib bo'lgach mainga qoshasiz (merge)</p>
+    <div class="asosoidiv">
+        <h3 style="color: blue;">Har bir yangi vazifa uchun alohida shox ochish -- professional dasturchilikning eng muhim qoidalaridan biri</h3>
+    </div>
+    <h1>Asosiy buyruqlar: </h1>
+    <hr>
+    <p style="color: red;"><span>git branch</span>-- barcha shoxlar ro'yhatini ko'rish.</p>
+    <p style="color: red;"><span>git brach feature-x</span>-- yangi shox yaratish</p>
+    <p style="color: red;"><span>git checkout feature-x</span>-- boshqa shoxga o'tish</p>
+    <p style="color: red;"><span>git checkout -b feature-x</span>-- yangi shox yaratish va unga o'tish (qisqa yo'l)</p>
+    <p style="color: red;"><span>git merge feature-x</span>-- boshqa shoxdagi o'zgarishlarni joriy shoxfa qoshadi
+    </p>
 </body>
 </html>
